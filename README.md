@@ -13,6 +13,8 @@ The library is built as `libsafemem.a` and exposes the header `safemem/safemem.h
 - Check whether a pointer is registered with `is_safe`
 - Clean up tracked memory before exiting on an allocation error
 
+Note : safe_mem **IS NOT** thread safe for now. Use it in multithreaded projects at your own risks.
+
 ## Requirements
 
 - A C11 compiler
