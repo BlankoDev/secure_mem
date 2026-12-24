@@ -1,5 +1,5 @@
 #include "safe_exit.h"
-#include "safemem/safemem.h"
+#include "safemem.h"
 #include <stdlib.h>
 #include <stdio.h>
 

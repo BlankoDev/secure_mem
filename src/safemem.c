@@ -1,4 +1,4 @@
-#include "safemem/safemem.h"
+#include "safemem.h"
 #include "errors.h"
 #include "safe_exit.h"
 #include <stdbool.h>
